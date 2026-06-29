@@ -1,9 +1,5 @@
 course = "mooc-java-programming-i"
 
-[exercises."part02-Part02_05.CarryOn"]
-id = 83154
-checksum = "bb3bc22189802bbc33011d229a68f046"
-
 [exercises."part02-Part02_06.AreWeThereYet"]
 id = 83155
 checksum = "cb510bca5897924fee73a3de7d0cf0f1"
