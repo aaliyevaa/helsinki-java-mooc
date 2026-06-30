@@ -17,6 +17,6 @@ public class SecondPlusThird {
             numbers.add(number);
         }
 
-        System.out.println(luvut.get(0));
+        System.out.println(numbers.get(2)+numbers.get(1));
     }
 }
