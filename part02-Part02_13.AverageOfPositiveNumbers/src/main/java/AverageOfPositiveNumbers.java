@@ -5,6 +5,23 @@ public class AverageOfPositiveNumbers {
 
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
+        int count = 0;
+        int sum = 0;
+        while (true){
+            int user = Integer.parseInt(scanner.nextLine());
+            if (user == 0){
+                break;
+            } else if(user>0){
+                count++;
+                sum+=user;
+            }
+        }
 
+        if (count==0){
+            System.out.println("Cannot calculate the average");
+        } else{
+            double average = (double) sum/count;
+            System.out.println(average);
+        }
     }
 }
