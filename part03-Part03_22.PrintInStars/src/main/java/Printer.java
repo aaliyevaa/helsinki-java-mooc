@@ -7,8 +7,16 @@ public class Printer {
         printArrayInStars(array);
     }
 
+    public static void starPrinter(int count){
+        for(int i = 1; i<=count;i++){
+            System.out.print("*");
+        }
+        System.out.println("");
+    }
     public static void printArrayInStars(int[] array) {
-        // Write some code in here
+        for(int i: array){
+            starPrinter(i);
+        }
     }
 
 }
