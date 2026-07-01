@@ -16,6 +16,13 @@ public class GreatestInList {
 
             list.add(input);
         }
+        int greatest = list.get(0);
+        for (int num: list){
+            if (num > greatest){
+                greatest = num;
+            }
+        }
+        System.out.println("The greatest number: "+greatest);
         
         System.out.println("");
 
