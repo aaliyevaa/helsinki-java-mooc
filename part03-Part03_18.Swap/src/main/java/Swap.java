@@ -1,4 +1,5 @@
 
+
 import java.util.Scanner;
 
 public class Swap {
@@ -22,6 +23,12 @@ public class Swap {
         // Implement here
         // asking for the two indices
         // and then swapping them
+        System.out.println("Give two indices to swap:");
+        int first = Integer.parseInt(scanner.nextLine());
+        int second = Integer.parseInt(scanner.nextLine());
+        int helper = array[second];
+        array[second] = array[first];
+        array[first] = helper;
 
         System.out.println("");
         index = 0;
