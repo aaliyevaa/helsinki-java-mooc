@@ -17,5 +17,13 @@ public class OnTheList {
             list.add(input);
         }
 
+        System.out.println("Search for?");
+        String target = scanner.nextLine();
+        if(list.contains(target)){
+            System.out.printf("%s was found!", target);
+        } else {
+            System.out.printf("%s was not found!", target);
+        }
+
     }
 }
