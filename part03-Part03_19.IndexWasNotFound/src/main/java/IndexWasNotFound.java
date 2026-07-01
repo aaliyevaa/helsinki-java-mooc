@@ -20,6 +20,20 @@ public class IndexWasNotFound {
         int searching = Integer.valueOf(scanner.nextLine());
 
         // Implement the search functionality here
+        int ind = 0;
+        boolean found = false;
+        for(int i = 0; i<array.length; i++){
+            if (array[i] == searching){
+                found = true;
+                System.out.printf("%d is at index %d.", searching, i);
+                break;
+            } else{
+                found = false;
+            }
+        }
+        if(!found){
+            System.out.printf("%d was not found.", searching);
+        }
     }
 
 }
