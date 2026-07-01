@@ -19,6 +19,11 @@ public class SumOfAList {
 
         System.out.println("");
 
-        // toteuta listan lukujen summan laskeminen tänne
+        int sum = 0;
+        for(int n: list){
+            sum+=n;
+        }
+        System.out.println("Sum: "+sum);
+
     }
 }
