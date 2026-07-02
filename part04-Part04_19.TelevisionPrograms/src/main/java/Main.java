@@ -1,3 +1,4 @@
+
 import java.util.ArrayList;
 import java.util.Scanner;
 
@@ -8,6 +9,30 @@ public class Main {
 
         ArrayList<TelevisionProgram> programs = new ArrayList<>();
         Scanner scanner = new Scanner(System.in);
+
+        while(true){
+            System.out.println("Name: ");
+            String name = scanner.nextLine();
+
+            if(name.isEmpty()){
+                break;
+            }
+
+            System.out.println("Duration: ");
+            int dur = Integer.parseInt(scanner.nextLine());
+
+            programs.add(new TelevisionProgram(name,dur));
+
+        }
+
+        System.out.println("Program's maximum duration? ");
+        int maxd = Integer.parseInt(scanner.nextLine());
+
+        for(TelevisionProgram tv: programs){
+            if(tv.getDuration()<=maxd){
+                System.out.println(tv);
+            }
+        }
 
     }
 }
