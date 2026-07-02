@@ -11,13 +11,14 @@ public class RememberTheseNumbers {
         while (true) {
             int luku = Integer.valueOf(scanner.nextLine());
             if (luku == -1) {
-                for (int i: numbers){
-                    System.out.println(i);
-                }
                 break;
             }
 
             numbers.add(luku);
+        }
+
+        for (int i = 0; i < numbers.size(); i++) {
+            System.out.println(numbers.get(i));
         }
 
     }
