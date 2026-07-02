@@ -8,13 +8,10 @@ public class ArrayPrinter {
     }
 
     public static void printNeatly(int[] array) {
-        int last = array[array.length -1];
-        for(int i: array){
-            if (i==last){
-                System.out.print(i);
-            } else {
-                System.out.print(i+", ");
-            }
+        // Write some code in here
+        for (int i = 0; i < array.length - 1; i++) {
+            System.out.print(array[i] + "," + " ");
         }
+        System.out.print(array[array.length - 1]);
     }
 }
