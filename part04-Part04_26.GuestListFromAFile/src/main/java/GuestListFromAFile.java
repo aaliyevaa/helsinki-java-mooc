@@ -13,6 +13,13 @@ public class GuestListFromAFile {
 
         ArrayList<String> list = new ArrayList<>();
         // implement reading the file here.
+        try(Scanner reader = new Scanner(Paths.get(file))) {
+            while (reader.hasNextLine()){
+                list.add(reader.nextLine());
+            }
+        } catch (Exception e) {
+            throw new RuntimeException(e);
+        }
         System.out.println("");
 
         System.out.println("Enter names, an empty line quits.");
