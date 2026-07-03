@@ -14,6 +14,19 @@ public class NumbersFromAFile {
         System.out.print("Upper bound? ");
         int upperBound = Integer.valueOf(scanner.nextLine());
 
+        int count = 0;
+        try(Scanner reader = new Scanner(Paths.get(file))){
+            while (reader.hasNextLine()){
+                int num = Integer.parseInt(reader.nextLine());
+                if (num>=lowerBound && num<=upperBound){
+                    count++;
+                }
+            }
+            System.out.println("Numbers: "+count);
+        } catch (Exception e) {
+            throw new RuntimeException(e);
+        }
+
     }
 
 }
