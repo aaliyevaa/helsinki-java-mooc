@@ -17,4 +17,16 @@ public class Book {
         return publicationYear;
     }
 
+    @Override
+    public boolean equals(Object obj){
+        if (obj == this) {return true;}
+
+        if (!(obj instanceof Book)) {return false;}
+
+        Book compared = (Book) obj;
+
+        return (this.name.equals(((compared.name))) &&
+                this.publicationYear == compared.publicationYear);
+    }
+
 }
