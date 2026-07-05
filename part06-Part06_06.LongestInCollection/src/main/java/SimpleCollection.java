@@ -19,4 +19,17 @@ public class SimpleCollection {
         return this.elements;
     }
 
+    public String longest(){
+        if (this.elements.isEmpty()) {return null;}
+
+        String obj = elements.get(0);
+
+        for (String element: elements) {
+            if (element.length() > obj.length()){
+                obj = element;
+            }
+        }
+        return obj;
+    }
+
 }
