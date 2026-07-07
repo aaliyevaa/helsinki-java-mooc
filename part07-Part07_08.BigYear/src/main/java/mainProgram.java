@@ -9,7 +9,10 @@ public class mainProgram {
         // as a parameter
 
         Scanner scan = new Scanner(System.in);
+        BirdDatabase db = new BirdDatabase();
+        UserInterface ui = new UserInterface(scan, db);
 
+        ui.start();
     }
 
 }
