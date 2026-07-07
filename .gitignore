@@ -1,0 +1,14 @@
+# IntelliJ hidden project settings
+.idea/
+*.iml
+*.iws
+
+# Java build outputs (compiled code)
+out/
+bin/
+*.class
+
+# TMC tool log files and internal caches
+.tmc/
+tmc/
+.tmc_config
