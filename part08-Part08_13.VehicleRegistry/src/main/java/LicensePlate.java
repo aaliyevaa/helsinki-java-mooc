@@ -19,4 +19,33 @@ public class LicensePlate {
         return country + " " + liNumber;
     }
 
+    public String getLiNumber() {return this.liNumber;}
+    public String getCountry() {return this.country;}
+
+
+    @Override
+    public boolean equals(Object object){
+        if(this==object){
+            return true;
+        }
+
+        if(!(object instanceof LicensePlate)){
+            return false;
+        }
+
+        LicensePlate compared = (LicensePlate) object;
+
+        if(this.country.equals(compared.getCountry())
+            && this.liNumber.equals(compared.getLiNumber())){
+            return true;
+        }
+
+        return false;
+    }
+
+
+    @Override
+    public int hashCode(){
+        return Objects.hash(this.country, this.liNumber);
+    }
 }
