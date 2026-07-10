@@ -1,3 +1,4 @@
+import java.util.Objects;
 
 public class SimpleDate {
 
@@ -10,6 +11,10 @@ public class SimpleDate {
         this.month = month;
         this.year = year;
     }
+
+    public int getDay() {return this.day;}
+    public int getMonth() {return  this.month;}
+    public int getYear() {return this.year;}
 
     @Override
     public String toString() {
@@ -49,6 +54,31 @@ public class SimpleDate {
         }
 
         return this.year - other.year - yearRemoved;
+    }
+
+    @Override
+    public boolean equals(Object object){
+        if (this==object){
+            return true;
+        }
+
+        if(!(object instanceof SimpleDate)){
+            return false;
+        }
+
+        SimpleDate compared = (SimpleDate) object;
+
+        if(this.day == compared.getDay()
+                && this.month == compared.getMonth()
+                && this.year == compared.getYear()){
+            return true;
+        }
+
+        return false;
+    }
+
+    public int hashCode(){
+        return Objects.hash(this.day, this.month, this.year);
     }
 
 }
