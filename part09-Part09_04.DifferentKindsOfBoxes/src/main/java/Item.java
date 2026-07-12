@@ -1,3 +1,4 @@
+import java.util.Objects;
 
 public class Item {
 
@@ -19,6 +20,28 @@ public class Item {
 
     public int getWeight() {
         return weight;
+    }
+
+    @Override
+    public boolean equals(Object obj){
+        if(this == obj){
+            return true;
+        }
+
+        if(!(obj instanceof Item)){
+            return false;
+        }
+
+        Item compared = (Item) obj;
+
+        if(this.getName().equals(compared.getName())){
+            return true;
+        }
+        return false;
+    }
+
+    public int hashCode(){
+        return Objects.hash(this.name);
     }
 
 }
