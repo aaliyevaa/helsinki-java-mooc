@@ -33,7 +33,7 @@ Each exercise folder contains the solution code and a short README describing wh
 - [x] Part 6
 - [x] Part 7
 
-### Java Programming II
+### Java Programming II ✅
 - [x] Part 1
 - [x] Part 2
 - [x] Part 3
